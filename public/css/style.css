@@ -1,0 +1,55 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: 'Segoe UI', sans-serif; color: #16211f; background: #fff; line-height: 1.5; }
+main { max-width: 1040px; margin: 0 auto; padding: 0 20px 48px; }
+
+.atas { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; position: sticky; top: 0; background: #ffffff; border-bottom: 1px solid #e2e6e5; }
+.atas b { font-size: 24px; }
+.atas a { color: #16211f; text-decoration: none; margin-left: 24px; }
+.atas a:hover { color: #9ea8a9; transition: color 0.2s; }
+
+.hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); align-items: center; gap: 32px; padding: 24px 0 32px; }
+.hero h1 { font-size: clamp(40px, 11vw, 80px); letter-spacing: -4px; line-height: 1; margin: 4px 0 12px; }
+.hero p { max-width: 340px; color: #5f6c69; }
+.model { height: 440px; background: #eef1f0; border-radius: 12px; overflow: hidden; }
+.model img { width: 100%; height: 100%; object-fit: contain; }
+
+.blok { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); border-radius: 12px; overflow: hidden; }
+.blok div { background: #708e8b; color: #fff; text-align: center; padding: 48px 24px; }
+.blok .gelap { background: #2e4a4c; }
+.blok h2 { font-size: 30px; font-weight: 500; margin: 0; }
+.blok p { margin: 8px 0 0; }
+
+.judul { text-align: center; margin: 48px 0 24px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+.card { box-shadow:1px 2px 5px #ddd; border-radius: 12px; padding: 12px; }
+.card img, .kosong { display: block; width: 100%; height: 240px; object-fit: contain; background: #f4f5f3; border-radius: 8px; }
+.kosong { display: flex; align-items: center; justify-content: center; color: #777; }
+.card h3 { font-size: 16px; margin: 12px 0 2px; }
+.card p { margin: 0; color: #6b7775; font-size: 14px; }
+.card .harga { color: #53969d; font-weight: 400; font-size: 17px; margin-bottom: 13px; }
+.card b { font-weight: 500; }
+.card form { display: inline; }
+
+.btn.lihat{display: inline-block; margin-top: 20px; background: #415753; color: #fff; border: 1px solid #566e6a; border-radius: 20px; padding: 14px 19px; font: inherit; font-size: 15px; text-decoration: none; cursor: pointer; display: inline-flex; align-items: center; margin-right: 2px; }
+.btn { display: inline-block; margin-top: 20px; background: #415753; color: #fff; border: 1px solid #566e6a; border-radius: 15px; padding: 7px 13px; font: inherit; font-size: 12px; text-decoration: none; cursor: pointer; display: inline-flex; align-items: center; margin-right: 2px; }
+.hapus { background: #fff; margin-right:10px; color: #b3261e; border-color: #b3261e; }
+.btn.hapus:hover { background: #b3261e; color: #fff; }
+.btn:hover { background: #0c0d0d;}
+
+.kotak { max-width: 440px; margin: 40px auto; padding: 28px; border: 1px solid #e2e6e5; border-top: 6px solid #2e4a4c; border-radius: 12px; }
+.kotak h1 { margin-top: 0; color: #2e4a4c; }
+.preview { display: block; width: 100%; height: 220px; object-fit: contain; background: #f4f5f3; margin-bottom: 16px; }
+.batal { margin-left: 12px; color: #555; }
+input, select { display: block; width: 100%; padding: 10px; margin: 6px 0 14px; border: 1px solid #ccc; border-radius: 6px; background: #fff; }
+.error { color: #b3261e; }
+
+.footer {text-align: center; padding: 20px 0;margin-top: 40px; color: #777; font-size: 14px; }
+
+.form {margin-bottom: 16px; margin:40px auto; max-width: 480px; padding: 25px; border: 1px solid #e2e6e5; border-top: 6px solid #2e4a4c; border-radius: 12px; }
+.form label { display: block; margin-bottom: 6px; font-weight: 500; }
+.form input, .form select { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; background: #fff; }
+
+.tabel-container { width: 1000px; overflow-x: auto; margin: 20px 0; }
+.tabel th, .tabel td {  padding: 8px; text-align: center; margin-top:20px; border: 1px solid #ccc; }
+.tabel th { background-color: #f2f2f2; }
